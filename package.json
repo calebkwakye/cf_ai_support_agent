@@ -1,0 +1,29 @@
+{
+  "name": "cf_ai_support_agent",
+  "version": "1.0.0",
+  "description": "AI-powered customer support agent built on Cloudflare",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build && wrangler dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite build && wrangler dev",
+    "deploy": "vite build && wrangler deploy",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "agents": "^0.0.67",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.0.6",
+    "@cloudflare/workers-types": "^4.20250124.2",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11",
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+# Environment Variables for Local Development
+# Copy this file to .dev.vars and fill in your values
+
+# Note: Workers AI doesn't require an API key when running locally or deployed to Cloudflare
+# The AI binding is automatically configured via wrangler.jsonc
+
+# If you want to use external AI providers (optional), add their keys here:
+# OPENAI_API_KEY=your_openai_api_key
+# ANTHROPIC_API_KEY=your_anthropic_api_key
